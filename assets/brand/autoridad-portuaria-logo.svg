@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 132" role="img" aria-labelledby="title desc">
+  <title id="title">Autoridad Portuaria</title>
+  <desc id="desc">Identificador visual generico para una demo de autoridad portuaria</desc>
+  <rect width="520" height="132" rx="18" fill="#ffffff"/>
+  <g transform="translate(22 20)">
+    <rect x="0" y="0" width="92" height="92" rx="18" fill="#0b4f7a"/>
+    <path d="M22 66h48" fill="none" stroke="#5fd3c7" stroke-width="7" stroke-linecap="round"/>
+    <path d="M30 54c6-8 14-12 24-12s18 4 24 12" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M46 22v52" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M30 34h32l13 12" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="46" cy="74" r="6" fill="#5fd3c7"/>
+  </g>
+  <g fill="#0b4f7a" font-family="Rubik, Arial, sans-serif">
+    <text x="135" y="58" font-size="34" font-weight="700">AUTORIDAD</text>
+    <text x="135" y="94" font-size="34" font-weight="700">PORTUARIA</text>
+  </g>
+</svg>
